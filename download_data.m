@@ -16,10 +16,10 @@ end %[output:group:24f52fd8]
 %   data: {"layout":"onright","rightPanelPercent":40}
 %---
 %[control:datePicker:1c9d]
-%   data: {"displayFormat":"dd-MMM-uuuu","label":"dates","run":"Nothing"}
+%   data: {"defaultValue":"2026-10-01","displayFormat":"dd-MMM-uuuu","label":"dates","run":"Nothing"}
 %---
 %[control:datePicker:07d9]
-%   data: {"displayFormat":"dd-MMM-uuuu","label":"Date picker","run":"Nothing"}
+%   data: {"defaultValue":"2026-10-31","displayFormat":"dd-MMM-uuuu","label":"Date picker","run":"Nothing"}
 %---
 %[output:73b18ac2]
 %   data: {"dataType":"text","outputData":{"text":"Success\nSuccess\nSuccess\nSuccess\nSuccess\nSuccess\n","truncated":false}}

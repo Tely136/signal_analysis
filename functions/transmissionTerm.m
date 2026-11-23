@@ -6,12 +6,13 @@ function T = transmissionTerm(alpha_interp,z_interp,z)
 % Query points outside this grid return NaN; no extrapolation is assumed.
     z_interp = z_interp(:);
     z = z(:);
-    if isvector(alpha_interp), alpha_interp = alpha_interp(:); end
-    assert(numel(z_interp) >= 2 && all(isfinite(z_interp)) && ...
-        all(diff(z_interp) > 0), 'Extinction grid must be finite and increasing.');
-    assert(ismatrix(alpha_interp) && size(alpha_interp,1) == numel(z_interp) && ...
-        all(isfinite(alpha_interp),'all'), ...
-        'Extinction must be finite, with one row per extinction-grid point.');
+    
+    if isvector(alpha_interp)
+        alpha_interp = alpha_interp(:); 
+    end
+
+    assert(numel(z_interp) >= 2 && all(isfinite(z_interp)) && all(diff(z_interp) > 0), 'Extinction grid must be finite and increasing.');
+    assert(ismatrix(alpha_interp) && size(alpha_interp,1) == numel(z_interp) && all(isfinite(alpha_interp),'all'), 'Extinction must be finite, with one row per extinction-grid point.');
     assert(all(isfinite(z)), 'Requested ranges must be finite.');
 
     % Integrate ALL columns along range. Interpolate optical depth before

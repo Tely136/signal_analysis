@@ -116,7 +116,7 @@ spectrogram(pc_MHz(:,1,1),'yaxis') %[output:46d7b3f0]
 %[appendix]{"version":"1.0"}
 %---
 %[metadata:view]
-%   data: {"layout":"hidecode"}
+%   data: {"layout":"inline"}
 %---
 %[control:slider:6345]
 %   data: {"defaultValue":1,"label":"prof_id","max":26,"maxLinkedVariable":"nProfiles","min":1,"run":"SectionToEnd","runOn":"ValueChanged","step":1}
