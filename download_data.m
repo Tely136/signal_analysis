@@ -13,7 +13,7 @@ end %[output:group:24f52fd8]
 %[appendix]{"version":"1.0"}
 %---
 %[metadata:view]
-%   data: {"layout":"onright","rightPanelPercent":40}
+%   data: {"layout":"inline","rightPanelPercent":40}
 %---
 %[control:datePicker:1c9d]
 %   data: {"defaultValue":"2026-10-01","displayFormat":"dd-MMM-uuuu","label":"dates","run":"Nothing"}
